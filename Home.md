@@ -10,3 +10,4 @@ TODO list:
 - change A* call
 - change A* algorithm to use callback function when pulling vertex out of the queue
 - change heuristic for A*? inflate?
+- use unordered map/set whenever possible (O(log(n)) -> O(1))
